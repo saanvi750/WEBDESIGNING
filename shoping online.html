@@ -1,0 +1,65 @@
+<html>
+<head>
+<title>Shopping cart </title>
+</head>
+<body>
+<style>
+body {
+font - family : Arial, sans - serif ;
+text - align: center ;
+background- color: aliceblue;
+}
+h1{
+color: blue;
+}
+.item {
+background - color: #ffa07a;
+border:2px solid #333;
+padding:10px;
+display : inline-block;
+}
+.cart {
+margin-top: 20px;
+padding:10px;
+background - color: #aaf0d1 ;
+display : inline-block;
+border-radius: 10px;
+}
+
+</style>
+</head>
+
+<div class="cart">
+<h3>Shopping Cart</h3>
+<p id="cartList">Cart is empty</p>
+<h3>Total:  ₹<span id="totalAmount">0</span></h3>
+</div>
+
+<script>
+let totalAmount = 0;
+function addToCart(item, price) {
+let cart = document.getElementByld("cartList");
+let total=document.getElementByld("totalAmount");
+//Update cart items 
+if (cart.innerHTML === "Cart is empty"){
+cart.innerHTML = item;
+}else {
+cart.innerHTML += "," + item;
+}
+//Update total amount
+totalAmount += price;
+total.innerHTML = totalAmount;
+}
+</script>
+
+<body>
+<h1>Welcome To To Our SHOP!!</h1>
+<p>No good feeling comes close to shopping online in your Jammies with a glass of juice with the kids asleep.</p>
+<p> When you see it online and you can’t stop thinking about it… Order it and have it delivered to you. Don’t overthink it, just do it!</p>
+<div class ="item">
+<p>
+<img src ="https://st2.depositphotos.com/1177973/6078/i/950/depositphotos_60781085-stock-photo-different-sports-balls.jpg"height ="200"width ="200">
+
+ball - ₹300</p>
+<button onclick="addToCart("ball',600)">Add to cart</button>
+</div>

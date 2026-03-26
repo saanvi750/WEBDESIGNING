@@ -1,0 +1,164 @@
+<html>
+<head>
+<title>Shopping cart </title>
+</head>
+<body>
+<style>
+
+body {
+font - family : Arial, sans - serif ;
+text - align: center ;
+background- color: aliceblue;
+}
+h1{
+color: blue;
+}
+.item {
+background - color: #ffa07a;
+border:2px solid #333;
+padding:10px;
+display : inline-block;
+}
+.cart {
+margin-top: 20px;
+padding:10px;
+background - color: #aaf0d1 ;
+display : inline-block;
+border-radius: 10px;
+}
+
+</head>
+<body>
+
+<h1>Welcome To Sport Club</h1>
+<p>let's make a good sport person</p>
+<p>The only way to prove that you’re a good sport is to lose.</p>
+
+<div class ="item">
+<p>
+<img src ="https://st2.depositphotos.com/1177973/6078/i/950/depositphotos_60781085-stock-photo-different-sports-balls.jpg"height ="200"width ="200">
+
+ball - ₹300</p>
+<button onclick="addToCart("ball',600)">Add to cart</button>
+</div>
+
+
+<div class ="item">
+<p>
+<img src ="https://tse4.mm.bing.net/th/id/OIP.HACK7vNEbxXnChFqWdx0XAHaHa?pid=Api&P=0&h=180"height ="200"width ="200">
+basketball - ₹500</p>
+<button onclick="addToCart('Basketball',600)">Add to cart</button>
+</div>
+
+
+<div class ="item">
+<p>
+<img src ="https://tse2.mm.bing.net/th/id/OIP.cSwNZdmYSmph0tTtaicn6gHaE6?pid=Api&P=0&h=180"height ="200"width ="200">
+
+football - ₹700</p>
+<button onclick="addToCart('football',600)">Add to cart</button>
+</div>
+
+
+<div class ="item">
+<p>
+<img src ="https://tse1.mm.bing.net/th/id/OIP.SbLOlG9tu-Y0kBEUWizRoAHaHa?pid=Api&P=0&h=180"height ="200"width ="200">
+
+volleyball - ₹900</p>
+<button onclick="addToCart('volleyball',600)">Add to cart</button>
+</div>
+
+
+<div class ="item">
+<p>
+<img src ="https://m.media-amazon.com/images/I/71q7cqXE0bL._AC_.jpg"height ="200"width ="200">
+cricket kit - ₹1100</p>
+<button onclick="addToCart('cricket kit',600)">Add to cart</button>
+</div>
+
+<div class ="item">
+<p>
+<img src ="https://tse2.mm.bing.net/th/id/OIP.gmsnRtGalt1bd0NjSPoPkAHaFj?pid=Api&P=0&h=180"height ="200"width ="200">
+chess - ₹200</p>
+<button onclick="addToCart('chess',600)">Add to cart</button>
+</div>
+
+
+<div class ="item">
+<p>
+<img src ="https://tse2.mm.bing.net/th/id/OIP.VnbdRGUnDE4lpVselve1mAHaE6?pid=Api&P=0&h=180"height ="200"width ="200">
+badminton - ₹400</p>
+<button onclick="addToCart('badminton',600)">Add to cart</button>
+</div>
+
+
+<div class ="item">
+<p>
+<img src ="https://tse3.mm.bing.net/th/id/OIP.iDkEs_pPMV55u_dtKn5QmAHaIE?pid=Api&P=0&h=180"height ="200"width ="200">
+men sport shirt - ₹700</p>
+<button onclick="addToCart('men sport shirt',600)">Add to cart</button>
+</div>
+
+<div class ="item">
+<p>
+<img src ="https://images-na.ssl-images-amazon.com/images/I/61db8c2QC1L._AC_UY741_.jpg"height ="200"width ="200">
+women sport shirt - ₹450</p>
+<button onclick="addToCart('women sport shirt',600)">Add to cart</button>
+</div>
+
+
+<div class ="item">
+<p>
+<img src ="https://5.imimg.com/data5/ANDROID/Default/2021/1/YJ/JM/ZU/36974239/product-jpeg.jpeg"height ="200"width ="200">
+ sport shoes men - ₹399</p>
+<button onclick="addToCart('badminton',600)">Add to cart</button>
+</div>
+
+
+<div class ="item">
+<p>
+<img src ="https://files.sophie.co.ke/2022/10/women-casual-shoes-fashion-breathable-wa_main-0_6806.jpg"height ="200"width ="200">
+women sport shoes - ₹700</p>
+<button onclick="addToCart('men sport shirt',600)">Add to cart</button>
+</div>
+
+<div class ="item">
+<p>
+<img src ="https://tse4.mm.bing.net/th/id/OIP.y8VoH7sa_Pf8mRqac_Vy0AHaDs?pid=Api&P=0&h=180"height ="200"width ="200">
+table tennis - ₹450</p>
+<button onclick="addToCart('women sport shirt',600)">Add to cart</button>
+</div>
+
+<div class="cart">
+<h3>Shopping Cart</h3>
+<p id="cartList">Cart is empty</p>
+<h3>Total:  ₹<span id="totalAmount">0</span></h3>
+</div>
+
+
+<script>
+let totalAmount = 0;
+function addToCart(item, price) {
+let cart = document.getElementByld("cartList");
+let total=document.getElementByld("totalAmount"); //Update cart items 
+if (cart.innerHTML === "Cart is empty"){
+cart.innerHTML = item;
+}else {
+cart.innerHTML += "," + item;
+}
+//Update total amount
+totalAmount += price;
+total.innerHTML = totalAmount;
+}
+</script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+

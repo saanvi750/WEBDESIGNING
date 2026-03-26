@@ -1,0 +1,67 @@
+<html>
+<head>
+<title>Typing Speed Challenge</title>
+<style>
+body{
+text-align: center;
+font-family:arial;
+background-color:#f2f2f2;
+}
+.box{
+width:400px;
+padding: 20px;
+margin:40px auto;
+Border-radius: 10px;
+background: white;
+}
+
+Textarea{
+width: 90%
+font-size: 16px;
+height: 80px;
+}
+
+button{
+padding: 8px 15px;
+margin-top: 10px;
+}
+
+</style>
+</head>
+<body>
+
+<div class="box">
+  <h2> ✍️TYPING SPEED CHALLENGE✍️</h2>
+<p id="text">
+"Imagine that everything you are typing is being read by the person you are applying to for your first job. Imagine that it's all going to be seen by your parents and your grandparents and your grandchildren as well."
+
+</p>
+
+<textarea id="input" placeholder="Start typing here..."></textarea><br>
+
+ <button onclick="startTest()">Start</button>
+ <button onclick="checkSpeed()">CheckSpeed</button>
+
+<h3 id="result"></h3>
+</div>
+
+<script>
+Var startTime;
+Function startTest(){
+Document.getElementById("input").value=""; startTime=new Date().getTime();
+}
+
+Function checkSpeed(){
+
+Var endTime=new Date().getTime();
+Var totalTime=(end Time-startTime)/1000;
+Var typedText =document.getElementById("input").value;
+
+Var words =  typed Text.split("").lenght;
+Var speed = Math.round((words/totalTime)*60);
+
+Document.getElementById("result").innerHTML="Typing Speed:"+speed+"words per minute";
+}
+</script>
+</body>
+</html>

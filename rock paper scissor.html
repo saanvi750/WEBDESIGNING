@@ -1,0 +1,30 @@
+Rock Paper Scissors
+<html>
+<head>
+<title>Rock,Paper,Scissors,</title>
+</head>
+<body>
+<h1>rock, paper, scissors</h1>
+<button onclick="playGame('rock')">Rock</button>
+<button onclick="playGame('paper')">Paper</button>
+<button onclick="playGame('scissors')">Scissors</button>
+<p id="result"></p>
+
+<script>
+function playGame(userChoice){
+const choices = ["rock","paper","scissors"];
+const conputerchoice = 
+choices[Math.floor(Math.random() * choices.length)];let result;
+
+
+if (userChoices === computerChocies) {result = "It's a draw!}";
+else if (userChoices === "rock" && computerChoices ==="scissors")||(userChoices === "paper" && computerChoices === "rock")||(userChoices === "scissors" && computerChoices ==="paper")                                                                    {
+result = "You win!";
+} else {
+result = "You lose!";
+}
+
+document.getElementByld("result").innerText = 'you chose ${userChoice}, Computer chose ${computerChoice}.$ {result}';
+</script>
+</body>
+</html>
